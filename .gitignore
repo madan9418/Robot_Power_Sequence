@@ -1,0 +1,9 @@
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.zip
+EventRecorderStub.scvd
+stm32f0_stdperiph_lib/*/*
+!stm32f0_stdperiph_lib/*/Libraries/
+!stm32f0_stdperiph_lib/*/Package_license.*
